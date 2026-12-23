@@ -1,4 +1,4 @@
-FROM hasura/graphql-engine:v2.51.10
+FROM hasura/graphql-engine:v2.51.11
 
 # Enable the console
 ENV HASURA_GRAPHQL_ENABLE_CONSOLE=true
